@@ -1,37 +1,5 @@
 [
   {
-    "date": "2026-10-17",
-    "date_label": "Samstag, 17. Oktober 2026",
-    "lang": "de",
-    "slots": {
-      "1": "leer",
-      "2": "leer",
-      "3": "leer",
-      "4": "leer",
-      "5": "leer",
-      "6": "leer"
-    },
-    "frisch": 0,
-    "fallback": 0,
-    "leer": 6
-  },
-  {
-    "date": "2026-10-17",
-    "date_label": "Saturday, October 17, 2026",
-    "lang": "en",
-    "slots": {
-      "1": "leer",
-      "2": "leer",
-      "3": "leer",
-      "4": "leer",
-      "5": "leer",
-      "6": "leer"
-    },
-    "frisch": 0,
-    "fallback": 0,
-    "leer": 6
-  },
-  {
     "date": "2026-10-18",
     "date_label": "Sonntag, 18. Oktober 2026",
     "lang": "de",
@@ -1458,6 +1426,38 @@
   {
     "date": "2026-12-01",
     "date_label": "Tuesday, December 1, 2026",
+    "lang": "en",
+    "slots": {
+      "1": "leer",
+      "2": "leer",
+      "3": "leer",
+      "4": "leer",
+      "5": "leer",
+      "6": "leer"
+    },
+    "frisch": 0,
+    "fallback": 0,
+    "leer": 6
+  },
+  {
+    "date": "2026-12-02",
+    "date_label": "Mittwoch, 2. Dezember 2026",
+    "lang": "de",
+    "slots": {
+      "1": "leer",
+      "2": "leer",
+      "3": "leer",
+      "4": "leer",
+      "5": "leer",
+      "6": "leer"
+    },
+    "frisch": 0,
+    "fallback": 0,
+    "leer": 6
+  },
+  {
+    "date": "2026-12-02",
+    "date_label": "Wednesday, December 2, 2026",
     "lang": "en",
     "slots": {
       "1": "leer",
